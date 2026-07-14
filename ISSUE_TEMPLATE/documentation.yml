@@ -1,0 +1,47 @@
+name: Documentation issue
+description: Report missing, incorrect, or unclear documentation.
+title: "[Docs]: "
+labels:
+  - documentation
+  - needs-triage
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Documentation location
+      description: Provide a URL or repository path.
+      placeholder: https://... or docs/getting-started.md
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Explain what is missing, incorrect, outdated, or unclear.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Provide corrected wording, examples, or expected guidance when possible.
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Audience
+      options:
+        - End users
+        - API consumers
+        - Contributors
+        - Operators
+        - Security reviewers
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I verified the issue against the latest published documentation.
+          required: true

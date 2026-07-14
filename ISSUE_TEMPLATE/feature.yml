@@ -1,0 +1,78 @@
+name: Feature request
+description: Propose a user-facing capability or meaningful product improvement.
+title: "[Feature]: "
+labels:
+  - enhancement
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: Explain the user problem first. Proposed implementations are useful, but the problem and expected outcome should remain clear.
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product area
+      options:
+        - Authentication and account
+        - Wallet and funding
+        - Markets and discovery
+        - Trading and orders
+        - Automations
+        - Analytics and portfolio
+        - Notifications
+        - API and integrations
+        - Developer experience
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem does this solve, and who experiences it?
+      placeholder: Users need to... because...
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the expected behavior without prescribing unnecessary implementation details.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe a possible workflow, API, or interface.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Explain current workarounds or other approaches.
+  - type: textarea
+    id: safety
+    attributes:
+      label: Security and financial considerations
+      description: Describe wallet, provider, privacy, authorization, order, or data-integrity implications.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Suggested priority
+      options:
+        - Launch blocker
+        - High impact
+        - Normal priority
+        - Future consideration
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I searched existing issues and discussions for this request.
+          required: true
+        - label: I described the user problem and expected outcome.
+          required: true

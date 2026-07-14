@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/uptions/.github/security/policy
+    about: Read the security policy and report vulnerabilities privately in the affected repository.
+  - name: Product support
+    url: https://github.com/orgs/uptions/discussions
+    about: Ask product questions and get help from the community.
+  - name: Polymarket status
+    url: https://status.polymarket.com
+    about: Check whether a provider incident is affecting markets or trading.

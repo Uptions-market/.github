@@ -1,0 +1,86 @@
+name: Provider integration issue
+description: Report a Polymarket or external provider integration problem.
+title: "[Provider]: "
+labels:
+  - integration
+  - needs-triage
+body:
+  - type: markdown
+    attributes:
+      value: Do not include API secrets, passphrases, private keys, wallet signatures, bearer tokens, or complete signed orders.
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Provider
+      options:
+        - Polymarket Gamma API
+        - Polymarket CLOB API
+        - Polymarket market WebSocket
+        - Polymarket user WebSocket
+        - Polymarket Data API
+        - Polymarket Bridge API
+        - Polygon RPC
+        - WalletConnect
+        - Email provider
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: operation
+    attributes:
+      label: Operation
+      options:
+        - Authentication
+        - Market discovery
+        - Order book
+        - Order signing
+        - Order submission
+        - Order reconciliation
+        - Cancellation
+        - Balance or allowance
+        - WebSocket subscription
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Describe the provider interaction and observed failure.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected provider behavior
+    validations:
+      required: true
+  - type: textarea
+    id: response
+    attributes:
+      label: Sanitized provider response
+      description: Include HTTP status, event type, request ID, provider order ID, or error code. Remove all secrets.
+  - type: input
+    id: time
+    attributes:
+      label: Approximate occurrence time
+      description: Include timezone.
+      placeholder: 2026-07-13 14:30 UTC
+    validations:
+      required: true
+  - type: input
+    id: market
+    attributes:
+      label: Market, condition, or token identifier
+      description: Include only public identifiers.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I checked the provider status page.
+          required: true
+        - label: I removed all credentials, tokens, private keys, signatures, and personal data.
+          required: true
+        - label: I confirmed this is not a private security report.
+          required: true
